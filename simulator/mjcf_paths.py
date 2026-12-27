@@ -6,7 +6,7 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 
-MODEL_NAME = "bipedal_plateform_no_arms"
+MODEL_NAME = "bipedal_platform_no_arms"
 
 
 def _repo_root() -> Path:
@@ -32,7 +32,7 @@ def _add_submodule_src_to_pythonpath() -> None:
 def _external_mjcf_dir() -> Path | None:
     _add_submodule_src_to_pythonpath()
     try:
-        from lerobot_humanoid_models.bipedal_plateform_no_arms.constants import MJCF_DIR
+        from lerobot_humanoid_models.bipedal_platform_no_arms.constants import MJCF_DIR
     except Exception:
         out = _submodule_mjcf_dir()
         return out if out.is_dir() else None

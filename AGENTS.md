@@ -2,8 +2,8 @@
 
 ## Remote Reference
 
-- Remote repository: <https://github.com/Virgileboat/lerobot-humanoid-identification>
-- Default branch: <https://github.com/Virgileboat/lerobot-humanoid-identification/tree/main>
+- Remote repository: <https://github.com/huggingface/lerobot-humanoid-identification>
+- Default branch: <https://github.com/huggingface/lerobot-humanoid-identification/tree/main>
 - Current tracked upstream branch: `origin/main`
 
 ## Full Project Context
